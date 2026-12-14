@@ -10,7 +10,7 @@
 
 
 
-[![dengxingzhi000's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=dengxingzhi000&theme=tokyo-night&bg_color=ffffff)](https://github.com/ashutosh00710/github-readme-activity-graph)
+[![dengxingzhi000's github contribution chart](https://ghchart.rshah.org/5a67d8/dengxingzhi000)](https://github.com/dengxingzhi000)
 
 ### Skills & Tech
 
