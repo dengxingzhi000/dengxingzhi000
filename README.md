@@ -10,7 +10,13 @@
 
 
 
-[![dengxingzhi000's github contribution chart](https://ghchart.rshah.org/5a67d8/dengxingzhi000)](https://github.com/dengxingzhi000)
+### Contribution Activity
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/dengxingzhi000/dengxingzhi000/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/dengxingzhi000/dengxingzhi000/output/github-snake.svg" />
+  <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/dengxingzhi000/dengxingzhi000/output/github-snake.svg" />
+</picture>
 
 ### Skills & Tech
 
